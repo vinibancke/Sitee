@@ -634,7 +634,7 @@
         <div class="sec-head">
           <div class="rule"></div>
           <h2>Monte seu orçamento</h2>
-          <p>Escolha o que seu projeto precisa e veja o valor na hora. Depois é só enviar o resumo direto pro meu WhatsApp.</p>
+          <p>Escolha o que seu projeto precisa e veja o valor na hora. Os valores por música e por projeto são uma referência de partida — podem subir ou baixar conforme o número de canais, a duração e a complexidade da música, e a gente acerta o valor final na conversa no WhatsApp. Só os serviços cobrados por hora têm valor fixo. Depois é só enviar o resumo direto pro meu WhatsApp.</p>
         </div>
 
         <div class="calc">
@@ -650,7 +650,7 @@
             </div>
 
             <div class="row" data-key="mix">
-              <div class="info"><b>Mixagem</b><span>R$ 750 por música</span></div>
+              <div class="info"><b>Mixagem</b><span>R$ 750 por música · valor de referência</span></div>
               <div class="stepper">
                 <button type="button" data-delta="-1" aria-label="Diminuir mixagem">−</button>
                 <output id="q-mix" aria-live="polite">0</output>
@@ -658,15 +658,23 @@
               </div>
             </div>
             <div class="row" data-key="master">
-              <div class="info"><b>Masterização</b><span>R$ 350 por música</span></div>
+              <div class="info"><b>Masterização</b><span>R$ 350 por música · valor de referência</span></div>
               <div class="stepper">
                 <button type="button" data-delta="-1" aria-label="Diminuir masterização">−</button>
                 <output id="q-master" aria-live="polite">0</output>
                 <button type="button" data-delta="1" aria-label="Aumentar masterização">+</button>
               </div>
             </div>
+            <div class="row" data-key="afinacao">
+              <div class="info"><b>Afinação e tratamento de voz</b><span>R$ 450 por música · valor de referência — 1 voz principal + até 2 backings: afinação, edição, equalização, compressão, efeitos e mixagem do vocal (música de ±3 min; acima ou abaixo disso o valor altera)</span></div>
+              <div class="stepper">
+                <button type="button" data-delta="-1" aria-label="Diminuir afinação de voz">−</button>
+                <output id="q-afinacao" aria-live="polite">0</output>
+                <button type="button" data-delta="1" aria-label="Aumentar afinação de voz">+</button>
+              </div>
+            </div>
             <div class="row" data-key="instrumento">
-              <div class="info"><b>Instrumento remoto</b><span>R$ 450 por instrumento, guitarra, baixo, violão, bateria MIDI, teclas…</span></div>
+              <div class="info"><b>Instrumento remoto</b><span>R$ 450 por instrumento · valor de referência — guitarra, baixo, violão, bateria MIDI, teclas…</span></div>
               <div class="stepper">
                 <button type="button" data-delta="-1" aria-label="Diminuir instrumentos">−</button>
                 <output id="q-instrumento" aria-live="polite">0</output>
@@ -674,15 +682,23 @@
               </div>
             </div>
             <div class="row" data-key="gravacao">
-              <div class="info"><b>Gravação</b><span>R$ 150 por hora, com ou sem você presente</span></div>
+              <div class="info"><b>Gravação presencial (estúdio)</b><span>R$ 150 por hora · valor fixo — estúdio parceiro From Hellcords incluso*</span></div>
               <div class="stepper">
-                <button type="button" data-delta="-1" aria-label="Diminuir horas de gravação">−</button>
+                <button type="button" data-delta="-1" aria-label="Diminuir horas de gravação presencial">−</button>
                 <output id="q-gravacao" aria-live="polite">0</output>
-                <button type="button" data-delta="1" aria-label="Aumentar horas de gravação">+</button>
+                <button type="button" data-delta="1" aria-label="Aumentar horas de gravação presencial">+</button>
+              </div>
+            </div>
+            <div class="row" data-key="producaohora">
+              <div class="info"><b>Produção / Gravação por hora (remoto)</b><span>R$ 150 por hora · valor fixo — gravação e produção avulsa à distância</span></div>
+              <div class="stepper">
+                <button type="button" data-delta="-1" aria-label="Diminuir horas de produção e gravação remota">−</button>
+                <output id="q-producaohora" aria-live="polite">0</output>
+                <button type="button" data-delta="1" aria-label="Aumentar horas de produção e gravação remota">+</button>
               </div>
             </div>
             <div class="row" data-key="producao">
-              <div class="info"><b>Produção completa</b><span>R$ 3.500 por música, arranjo + instrumentos tocados por mim</span></div>
+              <div class="info"><b>Produção completa</b><span>R$ 3.500 por música · valor de referência — arranjo + instrumentos tocados por mim</span></div>
               <div class="stepper">
                 <button type="button" data-delta="-1" aria-label="Diminuir produções completas">−</button>
                 <output id="q-producao" aria-live="polite">0</output>
@@ -696,7 +712,8 @@
             <span class="total" id="total">R$ 0</span>
             <ul id="summary"></ul>
             <p class="empty" id="empty-note">Nenhum item ainda, ajuste as quantidades ao lado.</p>
-            <p class="note">Valores de referência pelos preços atuais. O orçamento final a gente confirma na conversa, conforme o tamanho do projeto.</p>
+            <p class="note">Os valores por música e por projeto — mixagem, masterização, afinação de voz, instrumento remoto e produção completa — são referências para um projeto típico. Se a sua música tem muitos canais, é longa ou mais complexa, o valor pode subir; se é simples, com poucos canais, pode baixar. O valor final a gente acerta na conversa no WhatsApp. Só os serviços por hora têm valor fixo: gravação presencial e produção/gravação remota, R$ 150 por hora.</p>
+            <p class="note">*Para gravações no Estúdio Soma, o valor da locação da sala é adicional — consulte no WhatsApp.</p>
             <a class="btn btn-wa disabled" id="wa-send" href="https://wa.me/5551995762657" target="_blank" rel="noopener" aria-disabled="true">
               Enviar esse orçamento no WhatsApp
             </a>
@@ -848,11 +865,13 @@
         var PRICES = {
           mix:        { price: 750,  label: "Mixagem",            unit: "música" },
           master:     { price: 350,  label: "Masterização",       unit: "música" },
+          afinacao:   { price: 450,  label: "Afinação e tratamento de voz", unit: "música" },
           instrumento:{ price: 450,  label: "Instrumento remoto", unit: "instrumento" },
-          gravacao:   { price: 150,  label: "Gravação",           unit: "hora" },
+          gravacao:   { price: 150,  label: "Gravação presencial (estúdio)", unit: "hora" },
+          producaohora:{ price: 150, label: "Produção / Gravação por hora (remoto)", unit: "hora" },
           producao:   { price: 3500, label: "Produção completa",  unit: "música" }
         };
-        var qty = { mix:0, master:0, instrumento:0, gravacao:0, producao:0 };
+        var qty = { mix:0, master:0, afinacao:0, instrumento:0, gravacao:0, producaohora:0, producao:0 };
         var fmt = new Intl.NumberFormat("pt-BR", { style:"currency", currency:"BRL", maximumFractionDigits:0 });
 
         var totalEl = document.getElementById("total");
@@ -889,7 +908,7 @@
             lines.forEach(function(l){
               msg.push("• " + qty[l.k] + "× " + PRICES[l.k].label + ", " + fmt.format(l.sub));
             });
-            msg.push("", "Total estimado: " + fmt.format(total), "", "Pode me passar os próximos passos?");
+            msg.push("", "Total estimado: " + fmt.format(total), "", "Sei que os valores por projeto são referência e podem ser ajustados na conversa — só os serviços por hora são fixos. Pode me passar os próximos passos?");
             waBtn.href = "https://wa.me/5551995762657?text=" + encodeURIComponent(msg.join("\n"));
             waBtn.classList.remove("disabled");
             waBtn.setAttribute("aria-disabled","false");
@@ -910,11 +929,11 @@
         });
 
         var PRESETS = {
-          master:   { mix:0, master:1, instrumento:0, gravacao:0, producao:0 },
-          mixmaster:{ mix:1, master:1, instrumento:0, gravacao:0, producao:0 },
-          ep:       { mix:4, master:4, instrumento:0, gravacao:0, producao:0 },
-          producao: { mix:0, master:0, instrumento:0, gravacao:0, producao:1 },
-          limpar:   { mix:0, master:0, instrumento:0, gravacao:0, producao:0 }
+          master:   { mix:0, master:1, afinacao:0, instrumento:0, gravacao:0, producaohora:0, producao:0 },
+          mixmaster:{ mix:1, master:1, afinacao:0, instrumento:0, gravacao:0, producaohora:0, producao:0 },
+          ep:       { mix:4, master:4, afinacao:0, instrumento:0, gravacao:0, producaohora:0, producao:0 },
+          producao: { mix:0, master:0, afinacao:0, instrumento:0, gravacao:0, producaohora:0, producao:1 },
+          limpar:   { mix:0, master:0, afinacao:0, instrumento:0, gravacao:0, producaohora:0, producao:0 }
         };
         document.querySelectorAll(".preset").forEach(function(btn){
           btn.addEventListener("click", function(){
