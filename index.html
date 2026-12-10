@@ -140,6 +140,28 @@
       .hero-stats span{font-size:.85rem;color:rgba(245,241,230,.78)}
       @media (max-width:700px){.hero-stats{grid-template-columns:1fr 1fr}.hero-stats div:last-child{grid-column:span 2}}
 
+      /* ---------- faixa de prova ---------- */
+      .proof{
+        background:#0c0d0c;color:var(--hero-ink);
+        padding:clamp(26px,4vw,40px) 0 clamp(44px,6vw,64px);
+        border-top:1px solid rgba(245,241,230,.14);
+      }
+      .proof-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+      .proof-item{
+        background:rgba(245,241,230,.05);
+        border:1px solid rgba(245,241,230,.15);
+        border-radius:16px;
+        padding:20px 20px 18px;
+        display:flex;flex-direction:column;gap:8px;
+      }
+      .proof-item b{
+        font-size:clamp(1.35rem,2.1vw,1.7rem);font-weight:900;letter-spacing:-.02em;line-height:1.1;
+        color:#ffb35c;
+      }
+      .proof-item span{font-size:.93rem;line-height:1.45;color:rgba(245,241,230,.78)}
+      @media (max-width:1020px){.proof-grid{grid-template-columns:repeat(2,1fr)}}
+      @media (max-width:520px){.proof-grid{grid-template-columns:1fr}}
+
       /* ---------- layout ---------- */
       .wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
       section{padding:clamp(52px,8vw,88px) 0}
@@ -435,6 +457,24 @@
       </div>
     </header>
 
+    <!-- FAIXA DE PROVA -->
+    <section class="proof" aria-label="Destaques da trajetória de Vinícius Bancke">
+      <div class="wrap">
+        <div class="proof-grid">
+          <div class="proof-item"><b>3.000+</b><span>músicas produzidas, mixadas e masterizadas</span></div>
+          <div class="proof-item"><b>100%</b><span>dos clientes recomendam</span></div>
+          <div class="proof-item"><b>Mais de 20 anos</b><span>de experiência em estúdio e palcos</span></div>
+          <div class="proof-item"><b>Remoto</b><span>atendimento pro Brasil inteiro</span></div>
+          <div class="proof-item"><b>Formado em Música</b><span>Licenciatura em Música, 2009</span></div>
+          <div class="proof-item"><b>Faustão</b><span>vencedor do Garagem do Faustão com o Área Restrita</span></div>
+          <div class="proof-item"><b>Garota dos Meus Sonhos</b><span>música da Área Restrita, mais de 3 meses em 1º lugar das mais pedidas da Rádio Atlântida</span></div>
+          <div class="proof-item"><b>Planeta Atlântida</b><span>no palco com a Área Restrita</span></div>
+          <div class="proof-item"><b>Claus e Vanessa</b><span>sou o guitarrista da dupla desde 2023</span></div>
+          <div class="proof-item"><b>Júlio Ritta</b><span>acompanho como baixista desde o início de 2026</span></div>
+        </div>
+      </div>
+    </section>
+
     <!-- SERVIÇOS -->
     <section id="servicos">
       <div class="wrap">
@@ -540,7 +580,6 @@
         <div class="sec-head">
           <div class="rule"></div>
           <h2>Depoimentos de clientes</h2>
-          <p>Avaliações publicadas na página do Facebook de Vinícius Bancke Produtor.</p>
         </div>
 
         <div class="fb-score">
@@ -657,7 +696,7 @@
             <div class="ab-card">
               <span class="ab-tag">Antes</span>
               <h3>Antes: a guia</h3>
-              <p>A guia recebida do artista, o ponto de partida do trabalho.</p>
+              <p>Essa guia nós criamos juntos aqui no meu home studio: o Enéias cantou e eu fiz a guitarra guia junto com ele. Esse foi o ponto de partida do trabalho.</p>
               <audio controls preload="metadata" src="assets/antes-guia-eneas-gabriel.wav" aria-label="Antes: guia da música de Enéias Gabriel"></audio>
             </div>
             <div class="ab-card after">
