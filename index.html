@@ -196,7 +196,8 @@
     <title>Vinícius Bancke, Produção Musical, Mix e Master</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" /></noscript>
     <style>
       :root{
         --bg:#eceee9;
@@ -205,7 +206,7 @@
         --surface-2:#f4f5f0;
         --ink:#131613;
         --ink-2:#3c423c;
-        --muted:#666c64;
+        --muted:#565d54;
         --line:#cfd3c8;
         --accent:#9a4c08;
         --accent-strong:#7f3e06;
@@ -654,9 +655,10 @@
         <a href="#plano-mensal">Plano mensal</a>
         <a href="#como-funciona">Como funciona</a>
         <a href="#sobre">Sobre</a>
-        <a class="nav-cta" href="https://wa.me/5551995762657?text=Oi%2C%20Vin%C3%ADcius!%20Quero%20falar%20sobre%20um%20projeto%20musical." target="_blank" rel="noopener">WhatsApp</a>
+        <a class="nav-cta" href="https://wa.me/5551995762657?text=Oi%2C%20Vin%C3%ADcius!%20Quero%20falar%20sobre%20um%20projeto%20musical." target="_blank" rel="noopener" aria-label="WhatsApp, falar sobre um projeto musical">WhatsApp</a>
       </div>
     </nav>
+    <main>
 
     <!-- HERO -->
     <header class="hero" id="topo">
@@ -747,13 +749,13 @@
               <span class="ab-tag">Antes</span>
               <h3>Antes: a guia</h3>
               <p>A guia recebida do artista, o ponto de partida do trabalho.</p>
-              <audio controls preload="metadata" src="assets/antes-guia-fabricio-dias.wav" aria-label="Antes: guia da música O Que Essa Mulher Tem, de Fabricio Dias"></audio>
+              <audio controls preload="none" src="assets/antes-guia-fabricio-dias.mp3" aria-label="Antes: guia da música O Que Essa Mulher Tem, de Fabricio Dias"></audio>
             </div>
             <div class="ab-card after">
               <span class="ab-tag">Depois</span>
               <h3>Depois: produzida, mixada e masterizada</h3>
               <p>O mesmo trecho com a produção completa: o Fabricio no violão base e os demais instrumentos tocados por mim.</p>
-              <audio controls preload="metadata" src="assets/depois-producao-fabricio-dias.wav" aria-label="Depois: música O Que Essa Mulher Tem produzida, mixada e masterizada"></audio>
+              <audio controls preload="none" src="assets/depois-producao-fabricio-dias.mp3" aria-label="Depois: música O Que Essa Mulher Tem produzida, mixada e masterizada"></audio>
             </div>
           </div>
         </div>
@@ -771,13 +773,13 @@
               <span class="ab-tag">Antes</span>
               <h3>Antes: a guia</h3>
               <p>Essa guia nós criamos juntos aqui no meu home studio: o Enéias cantou e eu fiz a guitarra guia junto com ele. Esse foi o ponto de partida do trabalho.</p>
-              <audio controls preload="metadata" src="assets/antes-guia-eneas-gabriel.wav" aria-label="Antes: guia da música de Enéias Gabriel"></audio>
+              <audio controls preload="none" src="assets/antes-guia-eneas-gabriel.mp3" aria-label="Antes: guia da música de Enéias Gabriel"></audio>
             </div>
             <div class="ab-card after">
               <span class="ab-tag">Depois</span>
               <h3>Depois: produzida, mixada e masterizada</h3>
               <p>O mesmo trecho com a produção completa, todos os instrumentos tocados por mim.</p>
-              <audio controls preload="metadata" src="assets/depois-producao-eneas-gabriel.wav" aria-label="Depois: música de Enéias Gabriel produzida, mixada e masterizada"></audio>
+              <audio controls preload="none" src="assets/depois-producao-eneas-gabriel.mp3" aria-label="Depois: música de Enéias Gabriel produzida, mixada e masterizada"></audio>
             </div>
           </div>
         </div>
@@ -1007,7 +1009,7 @@
               <h3>Estúdio Soma</h3>
               <p>Um dos estúdios mais renomados de Porto Alegre. O adicional do Soma a gente combina no WhatsApp.</p>
               <div class="hell-links">
-                <a class="link-out" href="https://somamusichub.com.br" target="_blank" rel="noopener">Visitar site →</a>
+                <a class="link-out" href="https://somamusichub.com.br" target="_blank" rel="noopener" aria-label="Visitar site do Estúdio Soma">Visitar site →</a>
               </div>
             </div>
           </div>
@@ -1019,7 +1021,7 @@
               <h3>From Hellcords Studios</h3>
               <p>Atendo também no From Hellcords Studios. A locação da sala é adicional, a combinar no WhatsApp.</p>
               <div class="hell-links">
-                <a class="link-out" href="https://fromhellcordsstudios.com" target="_blank" rel="noopener">Visitar site →</a>
+                <a class="link-out" href="https://fromhellcordsstudios.com" target="_blank" rel="noopener" aria-label="Visitar site do From Hellcords Studios">Visitar site →</a>
               </div>
             </div>
           </div>
@@ -1140,6 +1142,7 @@
       </div>
     </section>
 
+    </main>
     <footer>
       <div class="wrap foot">
         <span class="foot-brand">
@@ -1149,7 +1152,7 @@
         <span>
           <a href="https://open.spotify.com/playlist/1Hl4KEWOw7swGyC0THpbmk" target="_blank" rel="noopener">Spotify</a> ·
           <a href="https://www.instagram.com/viniciusbancke" target="_blank" rel="noopener">Instagram</a> ·
-          <a href="https://wa.me/5551995762657" target="_blank" rel="noopener">WhatsApp</a> ·
+          <a href="https://wa.me/5551995762657" target="_blank" rel="noopener" aria-label="WhatsApp de Vinícius Bancke">WhatsApp</a> ·
           <a href="#topo">Voltar ao topo</a>
         </span>
       </div>
